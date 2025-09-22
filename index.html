@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weather-app.css">
+    <script src="weather-app.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Today's Weather</h1>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="search-bar" placeholder="🔍 Search for a city...">
+            <button id="search-button" onclick="loadCity()">Search</button>
+        </div>
+
+        <div class="weather-card">
+            <div class="weather-main">
+                <img id="image" alt="Weather Icon">
+                <h2 id="location-name"></h2>
+                <p id="location-date"></p>
+                <p id="location-time"></p>
+                <h3 id="location-forecast"></h3>
+            </div>
+            <div class="weather-details">
+                <p><strong>💧 Humidity:</strong> <span id="humidity"></span></p>
+                <p><strong>༄ Wind:</strong> <span id="wind"></span></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
